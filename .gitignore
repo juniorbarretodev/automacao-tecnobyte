@@ -1,0 +1,17 @@
+# Python (Arquivos gerados automaticamente)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ambientes virtuais (Caso você use no futuro)
+venv/
+env/
+.env
+
+# Arquivos temporários do seu projeto específico
+tmp_*.py
+tmp_out.txt
+
+# Editores de código
+.vscode/
